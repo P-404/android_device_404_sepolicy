@@ -24,3 +24,6 @@ hal_client_domain(system_server, hal_lineage_fastcharge)
 
 # Let system server toggle xtra-daemon
 set_prop(system_server, xtra_control_prop)
+
+# PowerShare
+add_service(system_server, powershare_manager_service);

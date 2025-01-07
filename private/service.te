@@ -6,3 +6,6 @@ type pocket_service, system_api_service, system_server_service, service_manager_
 
 # Lineage
 type lineage_health_interface_service, system_api_service, system_server_service, service_manager_type;
+
+# PowerShare
+type powershare_manager_service, system_api_service, system_server_service, service_manager_type;
