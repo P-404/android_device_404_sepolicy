@@ -1,0 +1,8 @@
+# DC Dimming
+
+# Fastcharge
+type sysfs_fastcharge, sysfs_type, fs_type;
+
+# PowerShare
+type hal_lineage_powershare_default, domain;
+type sysfs_powershare, sysfs_type, fs_type;

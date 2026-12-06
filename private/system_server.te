@@ -1,0 +1,17 @@
+# Powershare
+hal_client_domain(system_server, hal_lineage_powershare)
+
+# Lineage
+hal_client_domain(system_server, hal_lineage_health)
+
+# CachedAppOptimizer
+allow system_server zygote_tmpfs:file rw_file_perms;
+
+# Lineage Touch
+hal_client_domain(system_server, hal_lineage_touch)
+
+# Lineage fastcharge
+hal_client_domain(system_server, hal_lineage_fastcharge)
+
+# Let system server toggle xtra-daemon
+set_prop(system_server, xtra_control_prop)
